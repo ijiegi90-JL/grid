@@ -1,0 +1,373 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.biy {
+  display: grid;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: repeat(3, 250px);
+  grid-template-rows: 200px 200px;
+  justify-content: center;
+  align-content: center;
+  height: 500px;
+  background-color: black;
+}
+.bo1 {
+  background-color: red;
+}
+.bo2 {
+  background-color: orange;
+}
+.bo3 {
+  background-color: yellow;
+}
+.bo4 {
+  background-color: green;
+}
+.bo5 {
+  background-color: aquamarine;
+}
+.bo6 {
+  background-color: aqua;
+}
+.biy2 {
+  display: grid;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: repeat(3, 250px);
+  grid-template-rows: 200px 200px;
+  justify-content: center;
+  height: 500px;
+  background-color: black;
+}
+.bi1 {
+  grid-column-start: 1;
+  grid-column-end: span 2;
+  background-color: red;
+}
+.bi2 {
+  background-color: orange;
+  grid-column-start: 3;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+.bi3 {
+  background-color: green;
+}
+.bi4 {
+  background-color: aqua;
+}
+.by1 {
+  display: grid;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: repeat(4, 183px);
+  grid-template-rows: 130px 200px 130px;
+  justify-content: center;
+  height: 600px;
+  background-color: black;
+}
+.be1 {
+  background-color: orange;
+  grid-column-start: 1;
+  grid-column-end: 5;
+}
+.be2 {
+  background-color: green;
+}
+.be3 {
+  background-color: red;
+  grid-column-start: 2;
+  grid-column-end: 5;
+}
+.be4 {
+  background-color: aqua;
+  grid-column-start: 1;
+  grid-column-end: 5;
+}
+.ba4 {
+  display: grid;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: 250px 100px 400px;
+  height: 500px;
+  background-color: black;
+  justify-content: center;
+  grid-template-areas:
+    "header1 header1 header"
+    "sidebar main main"
+    "footer footer footer";
+}
+.bs1 {
+  grid-area: header1;
+  background-color: orange;
+}
+.bs2 {
+  grid-area: header;
+  background-color: red;
+}
+.bs3 {
+  background-color: green;
+}
+.bs4 {
+  grid-area: main;
+  background-color: aqua;
+}
+.bs5 {
+  grid-area: footer;
+  background-color: orangered;
+}
+.ba5 {
+  display: grid;
+  row-gap: 10px;
+  column-gap: 8px;
+  grid-template-columns: repeat(6, 125px);
+  grid-template-rows: 125px 125px 125px;
+  height: 500px;
+  justify-content: center;
+  align-content: center;
+  background-color: black;
+}
+.bd1 {
+  background-color: green;
+}
+.bd2 {
+  background-color: orange;
+}
+.bd3 {
+  background-color: aqua;
+}
+.bd4 {
+  background-color: orangered;
+}
+.bd5 {
+  background-color: aqua;
+}
+.bd6 {
+  background-color: orange;
+}
+.bd7 {
+  background-color: orange;
+}
+.bd8 {
+  background-color: green;
+}
+.bd9 {
+  background-color: orangered;
+}
+.bd10 {
+  background-color: aqua;
+}
+.bd11 {
+  background-color: orangered;
+}
+.bd12 {
+  background-color: red;
+}
+.bd13 {
+  background-color: green;
+}
+.bd14 {
+  background-color: red;
+}
+.bd15 {
+  background-color: aqua;
+}
+.bd16 {
+  background-color: orangered;
+}
+.bd17 {
+  background-color: green;
+}
+.bd18 {
+  background-color: aqua;
+}
+.bf6 {
+  display: grid;
+  row-gap: 10px;
+  column-gap: 10px;
+  grid-template-columns: repeat(4, 191px);
+  grid-template-rows: 100px 100px 100px 100px 100px;
+  justify-content: center;
+  align-content: center;
+  height: 600px;
+  background-color: black;
+}
+.jb1 {
+  background-color: red;
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.jb2 {
+  background-color: green;
+}
+.jb3 {
+  background-color: orange;
+}
+.jb4 {
+  background-color: orangered;
+}
+.jb5 {
+  background-color: green;
+}
+.jb6 {
+  background-color: aqua;
+}
+.jb7 {
+  background-color: black;
+}
+
+.jb8 {
+  background-color: orange;
+  grid-row-start: 3;
+  grid-row-end: 5;
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.jb9 {
+  background-color: aquamarine;
+}
+.jb10 {
+  background-color: red;
+}
+.jb11 {
+  background-color: green;
+}
+.jb12 {
+  background-color: black;
+}
+.jb13 {
+  background-color: aquamarine;
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+.jb14 {
+  background-color: orange;
+}
+.nm7 {
+  display: grid;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: repeat(3, 250px);
+  grid-template-rows: 125px 125px 125px;
+  justify-content: center;
+  height: 500px;
+  background-color: black;
+}
+.mn1 {
+  background-color: orange;
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+.mn2 {
+  background-color: green;
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+.mn3 {
+  background-color: aqua;
+  grid-column-start: 2;
+  grid-column-end: 4;
+}
+.mn4 {
+  background-color: red;
+}
+.mn5 {
+  background-color: orange;
+}
+.nm8 {
+  display: grid;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: repeat(5, 142px);
+  grid-template-rows: 125px 125px 125px;
+  justify-content: center;
+  height: 500px;
+  background-color: black;
+}
+.bb1 {
+  background-color: red;
+}
+.bb2 {
+  background-color: orange;
+}
+.bb3 {
+  background-color: aquamarine;
+}
+.bb4 {
+  background-color: aqua;
+}
+.bb5 {
+  background-color: green;
+}
+.bb6 {
+  background-color: orange;
+}
+.bb7 {
+  background-color: red;
+}
+.bb8 {
+  background-color: orangered;
+  grid-column-start: 3;
+  grid-column-end: 6;
+}
+.bb9 {
+  background-color: aquamarine;
+  grid-column-start: 1;
+  grid-column-end: 6;
+}
+
+.nm9 {
+  display: grid;
+  grid-template-columns: repeat(4, 191px);
+  grid-template-rows: 150px 150px 150px;
+  row-gap: 20px;
+  column-gap: 20px;
+  justify-content: center;
+  height: 500px;
+  background-color: black;
+}
+.bl1 {
+  background-color: orange;
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.bl2 {
+  background-color: red;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+.bl3 {
+  background-color: aqua;
+  grid-column-start: 3;
+  grid-column-end: 5;
+}
+.bl4 {
+  background-color: aquamarine;
+  grid-column-start: 3;
+  grid-column-end: 5;
+  grid-row-start: 2;
+  grid-row-end: 4;
+  display: grid;
+  grid-template-columns: repeat(2, 175px);
+  grid-template-rows: 140px 140px;
+  row-gap: 10px;
+  column-gap: 20px;
+  padding: 15px;
+}
+.bl5 {
+  background-color: green;
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.bl6 {
+  background-color: greenyellow;
+}
+.bl7 {
+  background-color: orange;
+}
